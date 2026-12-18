@@ -1,0 +1,54 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* COLOR SYSTEM */
+:root {
+  --primary: #17B6C7;
+  --dark: #191919;
+  --muted: #AEAEAF;
+  --bg: #ffffff;
+  --border: rgba(0, 0, 0, 0.08);
+}
+
+/* BODY */
+body {
+  background: var(--bg);
+  color: var(--dark);
+
+  font-family: Inter, "Segoe UI", sans-serif;
+
+  line-height: 1.6;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ROOT */
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* BUTTON BASE */
+button {
+  font-family: inherit;
+}
+
+/* IMAGE */
+img {
+  max-width: 100%;
+  display: block;
+}

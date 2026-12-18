@@ -1,0 +1,305 @@
+/* Style Tokens Architecture mirroring the Portal Identity */
+:root {
+    --bg-light-canvas: #f6f9fc;
+    --text-navy-head: #2c4a4f;
+    /* Core brand accent tone */
+    --text-slate-subtle: #4a5568;
+    --border-input-default: #cbd5e1;
+    --border-input-focus: #335f66;
+    --card-bg-white: #ffffff;
+
+    /* CTA System weights */
+    --brand-teal-primary: #335f66;
+    --brand-teal-hover: #24464c;
+    --brand-teal-light-bg: #8cb1b5;
+}
+
+body {
+    background-color: var(--bg-light-canvas);
+    margin: 0;
+    padding: 0;
+}
+
+.talk-expert-root {
+    max-width: 840px;
+    /* Restrained elegant width for focused single-column form entries */
+    margin: 0 auto;
+    padding: 64px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* ==========================================
+   HEADER PRESENTATION
+   ========================================== */
+.talk-expert-header {
+    text-align: center;
+}
+
+.talk-expert-header h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--text-navy-head);
+    margin: 0 0 14px 0;
+    letter-spacing: -0.01em;
+}
+
+.talk-expert-header p {
+    font-size: 1.05rem;
+    color: var(--text-slate-subtle);
+    max-width: 580px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   FORM CONTAINER CARD
+   ========================================== */
+.form-container-card {
+    background-color: var(--card-bg-white);
+    border: 1px solid #edf2f7;
+    border-radius: 12px;
+    padding: 48px;
+    /* Spacious internal padding preventing a crowded feel */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+}
+
+@media (max-width: 640px) {
+    .form-container-card {
+        padding: 28px 20px;
+    }
+}
+
+.expert-consultation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.form-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 28px;
+}
+
+@media (max-width: 640px) {
+    .form-fields-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Individual field groupings */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full-width {
+    grid-column: span 2;
+}
+
+@media (max-width: 640px) {
+    .form-group.full-width {
+        grid-column: span 1;
+    }
+}
+
+.form-group label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* Input Fields & Component States matching the exact platform theme */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 16px;
+    border: 1px solid var(--border-input-default);
+    border-radius: 6px;
+    font-size: 0.92rem;
+    color: #1e293b;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--border-input-focus);
+    box-shadow: 0 0 0 3px rgba(51, 95, 102, 0.08);
+}
+
+.form-group select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%234a5568'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 14px;
+    padding-right: 40px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    font-family: inherit;
+}
+
+/* Actions Row layout */
+.form-action-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 24px;
+    margin-top: 8px;
+}
+
+.btn-cancel-form {
+    background: transparent;
+    border: none;
+    color: var(--text-slate-subtle);
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 12px 24px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.btn-cancel-form:hover {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+.btn-submit-form {
+    background-color: var(--brand-teal-primary);
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit-form:hover {
+    background-color: var(--brand-teal-hover);
+}
+
+/* ==========================================
+   SUCCESS CONTEXT STATE
+   ========================================== */
+.form-success-state {
+    text-align: center;
+    padding: 32px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.success-icon-badge {
+    width: 64px;
+    height: 64px;
+    background-color: #f0fdf4;
+    color: #16a34a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+}
+
+.form-success-state h2 {
+    font-size: 1.8rem;
+    color: var(--text-navy-head);
+    margin: 0 0 12px 0;
+}
+
+.form-success-state p {
+    font-size: 1rem;
+    color: var(--text-slate-subtle);
+    max-width: 440px;
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+}
+
+.btn-success-back {
+    background-color: var(--brand-teal-primary);
+    color: #ffffff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-success-back:hover {
+    background-color: var(--brand-teal-hover);
+}
+
+/* ==========================================
+   FOOTER INFORMATION
+   ========================================== */
+.talk-expert-footer {
+    text-align: center;
+    font-size: 0.82rem;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+/* ==========================================
+   BACK NAVIGATION STYLING
+   ========================================== */
+.back-navigation-axis {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: -12px;
+    /* Pulls the header alignment closer naturally */
+}
+
+.btn-back-dashboard {
+    background: transparent;
+    border: none;
+    color: var(--brand-teal-primary);
+    font-size: 0.92rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 8px 12px;
+    margin-left: -12px;
+    /* Aligns visually perfect with the outer container grid line */
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-back-dashboard .arrow-icon {
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+}
+
+.btn-back-dashboard:hover {
+    background-color: #edf2f6;
+    color: var(--brand-teal-hover);
+}
+
+.btn-back-dashboard:hover .arrow-icon {
+    transform: translateX(-3px);
+    /* Subtle intuitive hover pull */
+}

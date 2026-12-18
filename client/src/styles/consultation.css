@@ -1,0 +1,195 @@
+/* Consultation Layout Style Tokens */
+:root {
+    --bg-light-surface: #f8fafc;
+    --text-navy-main: #2c4a4f;
+    /* Muted charcoal dark teal used across text headings */
+    --text-slate-body: #64748b;
+    /* Standard neutral body copy */
+    --border-subtle: #f1f5f9;
+    --card-white: #ffffff;
+    --brand-teal-cta: #335f66;
+    /* Primary button tone matching your application styles */
+}
+
+body {
+    background-color: var(--bg-light-surface);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.consultation-root {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 60px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+/* ==========================================
+   PAGE HEADER
+   ========================================== */
+.consultation-header {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.consultation-header h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: var(--text-navy-main);
+    margin: 0 0 14px 0;
+}
+
+.consultation-header p {
+    font-size: 1.05rem;
+    color: var(--text-slate-body);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   SERVICES GRID (2-Column Layout)
+   ========================================== */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.service-card {
+    background-color: var(--card-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 32px;
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.015);
+}
+
+.service-icon-box {
+    width: 48px;
+    height: 48px;
+    background-color: #f0fdfa;
+    /* Ultra soft teal tint base background */
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.service-content h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-navy-main);
+    margin: 0 0 10px 0;
+}
+
+.service-content p {
+    font-size: 0.92rem;
+    color: var(--text-slate-body);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ==========================================
+   PERKS HORIZONTAL RIBBON
+   ========================================== */
+.perks-ribbon {
+    background-color: #eef2ff;
+    /* Crisp light violet/indigo base container */
+    border-radius: 8px;
+    padding: 18px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+@media (max-width: 640px) {
+    .perks-ribbon {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.perk-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.perk-icon {
+    font-size: 1.05rem;
+    color: var(--brand-teal-cta);
+}
+
+.perk-text {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+/* ==========================================
+   EXPERT GUIDANCE FOOTER CARD
+   ========================================== */
+.expert-guidance-footer {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.expert-card-inner {
+    background-color: var(--card-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 56px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+}
+
+.expert-card-inner h2 {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: var(--text-navy-main);
+    margin: 0 0 12px 0;
+    letter-spacing: -0.01em;
+}
+
+.expert-card-inner p {
+    font-size: 1.05rem;
+    color: var(--text-slate-body);
+    max-width: 520px;
+    line-height: 1.5;
+    margin: 0 0 32px 0;
+}
+
+.btn-talk-expert {
+    background-color: var(--brand-teal-cta);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    padding: 16px 36px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-talk-expert:hover {
+    background-color: #24464c;
+}

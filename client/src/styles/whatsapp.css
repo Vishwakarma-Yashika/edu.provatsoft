@@ -1,0 +1,52 @@
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 60px;
+    height: 60px;
+    background: #88bdbc;
+    /* your brand teal */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+
+    box-shadow:
+        0 0 0 6px rgba(136, 189, 188, 0.15),
+        0 10px 30px rgba(37, 78, 88, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float img {
+    width: 28px;
+    height: 28px;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-3px) scale(1.08);
+    box-shadow:
+        0 0 0 10px rgba(136, 189, 188, 0.2),
+        0 14px 35px rgba(37, 78, 88, 0.3);
+}
+
+.whatsapp-float::after {
+    content: "Chat with Expert";
+    position: absolute;
+    right: 70px;
+    background: #112D32;
+    color: white;
+    font-size: 11px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateX(10px);
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover::after {
+    opacity: 1;
+    transform: translateX(0);
+}

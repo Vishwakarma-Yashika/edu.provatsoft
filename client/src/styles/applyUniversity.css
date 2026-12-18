@@ -1,0 +1,421 @@
+/* Core Structural Environment Variables Theme Matrix Selection */
+.portal-container {
+    background-color: #F8FAFA;
+    /* Premium off-white / very soft light teal environment */
+    min-height: 100vh;
+    padding-bottom: 80px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #112D32;
+    /* Primary Dark text value style color selection */
+}
+
+/* 1. Sticky Navigation Progress Stepper System CSS Layout rules */
+.stepper-sticky-wrapper {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E3EFF0;
+    box-shadow: 0 4px 20px rgba(17, 45, 50, 0.03);
+    padding: 24px 40px;
+}
+
+.stepper-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-Content: space-between;
+    align-items: center;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex-grow: 1;
+}
+
+.step-item:last-child {
+    flex-grow: 0;
+}
+
+.step-node {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #E6F0F0;
+    color: #254E58;
+    display: flex;
+    align-items: center;
+    justify-Content: center;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid transparent;
+}
+
+.step-label {
+    margin-left: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #7E9296;
+    white-space: nowrap;
+}
+
+.step-line {
+    height: 2px;
+    background-color: #E6F0F0;
+    flex-grow: 1;
+    margin: 0 16px;
+}
+
+/* Stepper Functional Highlight States Rulesets */
+.step-item.active .step-node {
+    background-color: #254E58;
+    /* Secondary signature choice */
+    color: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(37, 78, 88, 0.15);
+}
+
+.step-item.active .step-label {
+    color: #112D32;
+    font-weight: 600;
+}
+
+.step-item.completed .step-node {
+    background-color: #88BDBC;
+    /* Primary color indicator accent token */
+    color: #112D32;
+}
+
+.step-item.completed .step-line {
+    background-color: #88BDBC;
+}
+
+/* 2. Form Content & Sections Layout Panel Grid Blueprint rules */
+.form-content-wrapper {
+    max-width: 1000px;
+    margin: 40px auto 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    /* Generous spacing rules */
+}
+
+.form-section-card {
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    padding: 40px;
+    border: 1px solid rgba(227, 239, 240, 0.8);
+    box-shadow: 0 10px 30px rgba(17, 45, 50, 0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-section-card:hover {
+    box-shadow: 0 14px 40px rgba(17, 45, 50, 0.04);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #F0F5F5;
+    padding-bottom: 18px;
+}
+
+.card-icon-frame {
+    font-size: 20px;
+    background-color: #F4FAFA;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 1px solid #E3EFF0;
+}
+
+.card-header h3 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #254E58;
+    margin: 0;
+}
+
+/* Form Input Element Component Row Fields Matrix */
+.form-grid-three {
+    display: grid;
+    grid-template-columns: repeat(3, 11fr);
+    gap: 24px;
+}
+
+.input-field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-field-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #7E9296;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+.input-field-group input,
+.input-field-group select,
+.input-field-group textarea {
+    padding: 13px 16px;
+    border: 1px solid #D9E4E5;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #112D32;
+    background-color: #FFFFFF;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.input-field-group input:focus,
+.input-field-group select:focus,
+.input-field-group textarea:focus {
+    border-color: #254E58;
+    box-shadow: 0 0 0 3px rgba(37, 78, 88, 0.06);
+    background-color: #FAFCFC;
+}
+
+.input-field-group input::placeholder {
+    color: #A3B6B8;
+}
+
+.span-full-width {
+    grid-column: span 3;
+}
+
+/* Section Anchored Intermediate Standard Flow Triggers Styles */
+.btn-save-continue {
+    margin-top: 30px;
+    background-color: transparent;
+    border: 1px dashed #254E58;
+    color: #254E58;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-save-continue:hover {
+    background-color: #F4FAFA;
+    border-style: solid;
+}
+
+/* 3. Document Matrix Elements UI Layout structure mapping */
+.document-upload-matrix {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.upload-container-slot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+    background-color: #F4FAFA;
+    border: 1px solid #E3EFF0;
+    border-radius: 12px;
+}
+
+.upload-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.upload-icon-label {
+    font-size: 18px;
+}
+
+.upload-doc-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: #112D32;
+}
+
+.custom-file-trigger {
+    font-size: 12px;
+    font-weight: 600;
+    background-color: #FFFFFF;
+    color: #254E58;
+    border: 1px solid #D2E2E3;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.custom-file-trigger:hover {
+    background-color: #254E58;
+    color: #FFFFFF;
+    border-color: #254E58;
+}
+
+/* 4. Review & Declaration Layout Box */
+.review-final-block {
+    border-top: 3px solid #88BDBC;
+}
+
+.review-preview-notice-board {
+    background-color: #F4FAFA;
+    border-left: 4px solid #88BDBC;
+    padding: 18px 24px;
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.review-preview-notice-board h4 {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #254E58;
+}
+
+.review-preview-notice-board p {
+    margin: 0;
+    font-size: 13px;
+    color: #5C7478;
+    line-height: 1.5;
+}
+
+.legal-terms-scroller-box {
+    border: 1px solid #EBF2F2;
+    background-color: #FAFCFC;
+    border-radius: 12px;
+    padding: 24px;
+    max-height: 260px;
+    overflow-y: auto;
+    text-align: left;
+    margin-bottom: 24px;
+}
+
+.legal-terms-scroller-box h5 {
+    margin: 0 0 14px 0;
+    font-size: 14px;
+    color: #112D32;
+    font-weight: 600;
+}
+
+.legal-terms-scroller-box ul {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.legal-terms-scroller-box li {
+    font-size: 13px;
+    color: #5C7478;
+    line-height: 1.6;
+}
+
+.checkbox-agreement-line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding: 4px 0;
+}
+
+.checkbox-agreement-line input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #254E58;
+    cursor: pointer;
+}
+
+.checkbox-agreement-line label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #112D32;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Primary Execution Portal Button CTA rules */
+.btn-proceed-payment {
+    width: 100%;
+    background-color: #254E58;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 0;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(37, 78, 88, 0.15);
+    transition: all 0.2s ease;
+    animation: fadeIn 0.25s ease-out;
+}
+
+.btn-proceed-payment:hover {
+    background-color: #1A373E;
+    box-shadow: 0 6px 20px rgba(37, 78, 88, 0.25);
+}
+
+/* Adaptive Media Breakpoints System Rules Layout Grid Structure */
+@media (max-width: 992px) {
+    .form-grid-three {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .span-full-width {
+        grid-column: span 2;
+    }
+
+    .document-upload-matrix {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .stepper-sticky-wrapper {
+        padding: 16px;
+        overflow-x: auto;
+    }
+
+    .step-label {
+        display: none;
+        /* Compress view profiles down smoothly on compact view sizes */
+    }
+
+    .form-grid-three {
+        grid-template-columns: 1fr;
+    }
+
+    .span-full-width {
+        grid-column: span 1;
+    }
+
+    .form-section-card {
+        padding: 24px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,521 @@
+.hero-section {
+    position: relative;
+    min-height: 92vh;
+
+    background:
+        linear-gradient(rgba(33, 42, 49, 0.45),
+            rgba(33, 42, 49, 0.55)),
+        url("../assets/hero-bg.jpeg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 8%;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+.hero-left {
+    max-width: 850px;
+}
+
+.hero-badge {
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(10px);
+
+    color: white;
+
+    margin-bottom: 25px;
+}
+
+.hero-left h1 {
+    font-size: 5.5rem;
+    line-height: 1.05;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero-left h3 {
+    font-size: 1.85rem;
+
+    line-height: 1.8;
+
+    font-weight: 600;
+
+    letter-spacing: 0.4px;
+
+    max-width: 750px;
+
+    color: rgba(255, 255, 255, 0.95);
+
+    margin-top: 18px;
+    margin-bottom: 35px;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+}
+
+.apply-btn {
+    background: #D97706;
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.apply-btn:hover {
+    background: #B45309;
+    transform: translateY(-3px);
+}
+
+.consult-btn {
+    background: white;
+    color: #112D32;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.consult-btn:hover {
+    background: #F3F4F6;
+    transform: translateY(-3px);
+}
+
+.hero-content {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.hero-cta {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 280px;
+}
+
+.hero-cta button {
+    width: 280px;
+}
+
+/* Secondary button */
+.secondary-btn {
+    background-color: transparent;
+    border: 1px solid #374151;
+}
+
+/* =========================
+   ZIGZAG BASE
+========================= */
+
+.zigzag-section {
+    padding: 90px 8%;
+    background: #f7fafb;
+}
+
+/* alternate bg */
+.zigzag-section.light-bg {
+    background: linear-gradient(135deg, #eef6f7, #ffffff);
+}
+
+/* FLEX CONTAINER */
+.zigzag-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* 🔥 FORCE REVERSE */
+.zigzag-container.reverse {
+    flex-direction: row-reverse !important;
+}
+
+/* =========================
+   IMAGE SIDE
+========================= */
+
+.zigzag-image img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+
+    opacity: 0;
+    transform: translateX(80px);
+    animation: slideIn 0.9s ease forwards;
+}
+
+/* reverse direction */
+.zigzag-container.reverse .zigzag-image img {
+    transform: translateX(-80px);
+}
+
+/* =========================
+   TEXT SIDE
+========================= */
+
+.zigzag-content {
+    flex: 1;
+    opacity: 0;
+    transform: translateY(25px);
+    animation: fadeUp 0.9s ease forwards;
+}
+
+.zigzag-content .tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(23, 182, 199, 0.12);
+    color: #0f5f6b;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.zigzag-content h2 {
+    font-size: 42px;
+    color: #112D32;
+    margin-bottom: 16px;
+}
+
+.zigzag-content p {
+    color: #4F4A41;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.zigzag-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #17B6C7;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.zigzag-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(23, 182, 199, 0.25);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 900px) {
+
+    .zigzag-container,
+    .zigzag-container.reverse {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    .zigzag-image img {
+        max-width: 320px;
+    }
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-box {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modal-box input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.submit-btn {
+    background: #17B6C7;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* =========================
+   CONSULTATION CTA
+========================= */
+
+.cta-section {
+    padding: 90px 8%;
+    background: #f7fafb;
+}
+
+.cta-box {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 55px 60px;
+
+    border: 1px solid rgba(136, 189, 188, .2);
+
+    box-shadow: 0 18px 40px rgba(17, 45, 50, .08);
+}
+
+.cta-content {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 70px;
+}
+
+/* LEFT */
+
+.cta-text {
+
+    flex: 1;
+}
+
+.cta-text h2 {
+
+    font-size: 30px;
+
+    color: #254E58;
+
+    margin-bottom: 18px;
+}
+
+.cta-text p {
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    color: #4F4A41;
+
+    max-width: 620px;
+
+    margin-bottom: 28px;
+}
+
+.cta-features {
+
+    display: flex;
+
+    gap: 28px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 35px;
+}
+
+.cta-features span {
+
+    color: #254E58;
+
+    font-weight: 500;
+}
+
+/* BUTTON */
+
+.cta-btn {
+
+    padding: 16px 34px;
+
+    background: #254E58;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .35s;
+}
+
+.cta-btn:hover {
+
+    background: #88BDBC;
+
+    color: #112D32;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 28px rgba(37, 78, 88, .2);
+}
+
+/* RIGHT IMAGE */
+
+.cta-image-wrapper {
+
+    width: 330px;
+
+    height: 330px;
+
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    background: #dff3f4;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.cta-image {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    opacity: .18;
+
+    filter:
+        grayscale(10%) brightness(1.2) saturate(60%);
+
+    transition: .4s;
+}
+
+.cta-box:hover .cta-image {
+
+    opacity: .28;
+
+    transform: scale(1.03);
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+
+    .cta-content {
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .cta-text p {
+
+        margin: auto auto 25px;
+    }
+
+    .cta-features {
+
+        justify-content: center;
+    }
+
+    .cta-image-wrapper {
+
+        width: 260px;
+
+        height: 260px;
+    }
+}
+
+/* Responsive */
+
+@media(max-width:900px) {
+
+    .cta-box {
+        padding: 40px 30px;
+    }
+
+    .cta-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-bg-image {
+
+        width: 320px;
+
+        right: -60px;
+
+        opacity: .08;
+    }
+
+    .cta-features {
+        justify-content: center;
+    }
+}

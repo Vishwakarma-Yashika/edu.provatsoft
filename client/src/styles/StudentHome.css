@@ -1,0 +1,501 @@
+/* --- Scope Container (Prevents Global Pollution) --- */
+.sh-container {
+    --sh-primary-theme: #88BDBC;
+    --sh-dark-theme: #112D32;
+    --sh-muted-theme: #6E8E91;
+    --sh-bg-theme: #F9FAFB;
+    --sh-white-theme: #FFFFFF;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: var(--sh-bg-theme);
+    color: var(--sh-dark-theme);
+    position: relative;
+    width: 100%;
+}
+
+/* --- Core UI Button Sub-system --- */
+.sh-btn-ui {
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sh-btn-accent {
+    background-color: var(--sh-primary-theme);
+    color: var(--sh-dark-theme);
+}
+
+.sh-btn-accent:hover {
+    background-color: #79afae;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(136, 189, 188, 0.3);
+}
+
+.sh-btn-trans {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: var(--sh-white-theme);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(8px);
+}
+
+.sh-btn-trans:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+}
+
+.sh-btn-dark {
+    background-color: var(--sh-dark-theme);
+    color: var(--sh-white-theme);
+}
+
+.sh-btn-dark:hover {
+    background-color: #1a4249;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(17, 45, 50, 0.15);
+}
+
+/* --- Eye-Catching Micro CTAs (Replaced Text Links) --- */
+.sh-text-link {
+    background: transparent;
+    border: 1px solid var(--sh-dark-theme);
+    color: var(--sh-dark-theme);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    border-radius: 30px;
+    margin-top: 15px;
+    width: fit-content;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.sh-text-link .sh-arrow {
+    margin-left: 8px;
+    transition: transform 0.25s ease;
+}
+
+.sh-text-link:hover {
+    background: var(--sh-dark-theme);
+    color: var(--sh-white-theme);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(17, 45, 50, 0.1);
+}
+
+.sh-text-link:hover .sh-arrow {
+    transform: translateX(4px);
+}
+
+/* --- Eyebrows & Tags --- */
+.sh-eyebrow {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--sh-muted-theme);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* --- 1 & 2. Immersive Canvas: Hero + Explore Courses (Zero White Borders) --- */
+.sh-hero-canvas-wrapper {
+    position: relative;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+.sh-canvas-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg,
+            rgba(17, 45, 50, 0.85) 0%,
+            rgba(17, 45, 50, 0.55) 50%,
+            rgba(17, 45, 50, 0.2) 100%);
+    z-index: 1;
+}
+
+/* Hero Section Layout Elements */
+.sh-hero-section {
+    position: relative;
+    z-index: 2;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.sh-hero-inner {
+    max-width: 650px;
+    color: var(--sh-white-theme);
+}
+
+.sh-hero-inner h1 {
+    font-size: 3.6rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.sh-hero-inner p {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    margin-bottom: 32px;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+.sh-hero-ctas {
+    display: flex;
+    gap: 16px;
+}
+
+/* --- Split Layout Engine --- */
+.sh-split-layout {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    min-height: 70vh;
+    align-items: center;
+}
+
+/* Merges courses section smoothly into the Hero BG image */
+.sh-split-courses .sh-pane-text {
+    color: var(--sh-white-theme);
+    background: rgba(17, 45, 50, 0.45);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    height: 100%;
+    min-height: 70vh;
+}
+
+.sh-split-courses .sh-pane-text h2 {
+    color: var(--sh-white-theme);
+}
+
+.sh-split-courses .sh-pane-text p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.sh-split-courses .sh-eyebrow {
+    color: var(--sh-primary-theme);
+}
+
+.sh-split-courses .sh-text-link {
+    border-color: var(--sh-white-theme);
+    color: var(--sh-white-theme);
+}
+
+.sh-split-courses .sh-text-link:hover {
+    background: var(--sh-white-theme);
+    color: var(--sh-dark-theme);
+}
+
+/* Separate standard styling for Universities section */
+.sh-split-universities {
+    background-color: rgba(136, 189, 188, 0.06);
+}
+
+.sh-layout-reversed {
+    flex-direction: row-reverse;
+}
+
+.sh-pane-text {
+    flex: 1;
+    padding: 6% 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sh-pane-text h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+    color: var(--sh-dark-theme);
+}
+
+.sh-pane-text p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--sh-muted-theme);
+    margin-bottom: 24px;
+}
+
+/* --- Minimized Media & Low Exposure Control --- */
+.sh-pane-media {
+    flex: 1;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4% 6%;
+    /* Compact frame layout padding */
+    background: transparent;
+}
+
+.sh-editorial-img {
+    width: 100%;
+    height: 100%;
+    max-height: 52vh;
+    /* Scaled down frame size */
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(17, 45, 50, 0.08);
+
+    /* Low Exposure / Editorial Film Treatment */
+    filter: brightness(82%) contrast(105%) saturate(90%);
+    transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    /* ADD THESE LINES TO BLEND THE EDGES LIKE IMAGE_2C00DE.PNG */
+    mask-image: radial-gradient(circle, black 70%, transparent 100%);
+    -webkit-mask-image: radial-gradient(circle, black 70%, transparent 100%);
+}
+
+.sh-split-layout:hover .sh-editorial-img {
+    filter: brightness(88%) contrast(102%) saturate(95%);
+    transform: scale(1.01) translateY(-2px);
+}
+
+/* --- 4. Admission Journey Sequence --- */
+.sh-journey-section {
+    padding: 140px 10%;
+    background-color: var(--sh-white-theme);
+}
+
+.sh-journey-heading {
+    text-align: center;
+    margin-bottom: 90px;
+}
+
+.sh-journey-heading h2 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--sh-dark-theme);
+    letter-spacing: -0.02em;
+}
+
+.sh-timeline-engine {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.sh-timeline-engine::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    bottom: 20px;
+    width: 1px;
+    background-color: rgba(136, 189, 188, 0.4);
+    transform: translateX(-50%);
+}
+
+.sh-timeline-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.sh-timeline-row:last-child {
+    margin-bottom: 0;
+}
+
+.sh-timeline-node {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+}
+
+.sh-node-circle {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--sh-white-theme);
+    border: 2.5px solid var(--sh-primary-theme);
+    box-shadow: 0 0 0 5px rgba(136, 189, 188, 0.15);
+}
+
+.sh-timeline-card-wrapper {
+    width: 45%;
+    position: relative;
+}
+
+.sh-align-left {
+    justify-content: flex-start;
+}
+
+.sh-align-right {
+    justify-content: flex-end;
+}
+
+.sh-align-left .sh-timeline-card-wrapper {
+    text-align: right;
+}
+
+.sh-align-right .sh-timeline-card-wrapper {
+    text-align: left;
+}
+
+/* --- Fixed High-Visibility Step Numbers & Micro-Animations --- */
+.sh-step-num-back {
+    font-size: 3.8rem;
+    /* Optimized structural sizing */
+    font-weight: 800;
+    color: var(--sh-dark-theme);
+    /* Dark visibility shift */
+    opacity: 0.28;
+    /* Crisp readability depth balance */
+    line-height: 1;
+    margin-bottom: 2px;
+    letter-spacing: -0.02em;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.sh-step-details {
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.sh-step-details h3 {
+    font-size: 1.4rem;
+    color: var(--sh-dark-theme);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.sh-step-details p {
+    font-size: 0.98rem;
+    color: var(--sh-muted-theme);
+    line-height: 1.6;
+}
+
+/* Dynamic Scroll/Hover Interactive States */
+.sh-timeline-row:hover .sh-step-num-back {
+    opacity: 0.9;
+    color: var(--sh-primary-theme);
+    transform: scale(1.05);
+}
+
+.sh-align-left:hover .sh-step-details {
+    transform: translateX(-5px);
+}
+
+.sh-align-right:hover .sh-step-details {
+    transform: translateX(5px);
+}
+
+/* --- 5. Consultation Focus Framework --- */
+.sh-consult-section {
+    padding: 120px 10%;
+    display: flex;
+    justify-content: center;
+    background-color: var(--sh-bg-theme);
+}
+
+.sh-consult-card {
+    background-color: var(--sh-white-theme);
+    padding: 60px 50px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 720px;
+    width: 100%;
+    box-shadow: 0 15px 45px rgba(17, 45, 50, 0.03);
+    border: 1px solid rgba(136, 189, 188, 0.15);
+}
+
+.sh-consult-card h2 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--sh-dark-theme);
+    margin-bottom: 14px;
+    letter-spacing: -0.02em;
+}
+
+.sh-consult-card p {
+    color: var(--sh-muted-theme);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+/* --- Responsive Matrix Layout Normalization --- */
+@media (max-width: 968px) {
+    .sh-hero-section {
+        height: auto;
+        padding: 120px 6% 60px 6%;
+    }
+
+    .sh-hero-inner h1 {
+        font-size: 2.8rem;
+    }
+
+    .sh-split-layout,
+    .sh-layout-reversed {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .sh-pane-text {
+        padding: 50px 6%;
+        flex: none;
+        width: 100%;
+    }
+
+    .sh-pane-media {
+        height: auto;
+        padding: 20px 6% 60px 6%;
+        flex: none;
+        width: 100%;
+    }
+
+    .sh-editorial-img {
+        max-height: 40vh;
+    }
+
+    .sh-timeline-engine::before {
+        left: 20px;
+        transform: none;
+    }
+
+    .sh-timeline-row {
+        flex-direction: row;
+        justify-content: flex-start;
+        margin-bottom: 45px;
+    }
+
+    .sh-timeline-node {
+        left: 20px;
+    }
+
+    .sh-timeline-card-wrapper {
+        width: 85%;
+    }
+
+    .sh-align-left .sh-timeline-card-wrapper,
+    .sh-align-right .sh-timeline-card-wrapper {
+        text-align: left;
+        padding-left: 45px;
+    }
+
+    .sh-align-left:hover .sh-step-details,
+    .sh-align-right:hover .sh-step-details {
+        transform: translateY(-2px);
+    }
+}

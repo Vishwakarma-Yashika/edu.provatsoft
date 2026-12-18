@@ -1,0 +1,398 @@
+/* --- Root Scope Styling Core Context Elements --- */
+.km-root-canvas {
+    --km-hex-dark-slate: #0b2226;
+    --km-hex-deep-emerald: #1c4e56;
+    --km-hex-mint-accent: #437f87;
+    --km-hex-soft-teal: #a3c6c4;
+    --km-hex-base-bg: #f4f7f6;
+    --km-hex-pure-white: #ffffff;
+    --km-hex-card-border-line: #e3ebf0;
+    --km-hex-text-body-dark: #2c3e50;
+    --km-hex-text-muted-slate: #64748b;
+
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--km-hex-base-bg);
+    color: var(--km-hex-dark-slate);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+.km-root-canvas * {
+    box-sizing: border-box;
+}
+
+/* --- Hero Showcase Dynamic Slate Block Area Panel --- */
+.km-hero-header-panel {
+    background: linear-gradient(180deg, #10343a 0%, var(--km-hex-dark-slate) 100%);
+    color: var(--km-hex-pure-white);
+    padding: 80px 6% 120px 6%;
+    text-align: center;
+}
+
+.km-hero-central-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Rounded Meta Pill Badges Alignment Row Line */
+.km-hero-meta-badges-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.km-hero-pill-badge,
+.km-hero-pill-badge-iconic {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 100px;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    letter-spacing: 0.01em;
+}
+
+.km-hero-pill-badge-iconic {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgba(67, 127, 135, 0.25);
+    border-color: rgba(67, 127, 135, 0.4);
+    color: #d1f0f4;
+}
+
+.km-clock-glyph {
+    font-size: 0.9rem;
+}
+
+/* Main Core Course Header Text Styling Layout Labels */
+.km-hero-main-title {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--km-hex-pure-white);
+    margin: 0 0 20px 0;
+    line-height: 1.2;
+}
+
+.km-hero-subtitle-pitch {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    max-width: 720px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-weight: 400;
+}
+
+/* --- Content Information Area Workspace Structure Canvas --- */
+.km-main-content-body {
+    max-width: 1000px;
+    width: 90%;
+    margin: -60px auto 60px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    position: relative;
+    z-index: 10;
+}
+
+/* --- Master Generic Base Structural Feature Cards Template Layout --- */
+.km-detailed-feature-card {
+    background-color: var(--km-hex-pure-white);
+    border-radius: 18px;
+    padding: 40px;
+    border: 1px solid var(--km-hex-card-border-line);
+    box-shadow: 0 10px 30px rgba(11, 34, 38, 0.02);
+}
+
+.km-card-section-heading {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--km-hex-dark-slate);
+    margin: 0 0 24px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: -0.01em;
+}
+
+.km-heading-vector-icon {
+    font-size: 1.35rem;
+    color: var(--km-hex-deep-emerald);
+}
+
+/* Content Text Inner Configurations Paragraph Blocks Context */
+.km-overview-paragraphs-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.km-overview-paragraphs-wrapper p {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    color: #475569;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* --- Horizontal Split Rows Configurations Layers Area Grid Blocks --- */
+.km-split-data-cards-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.km-split-block-half {
+    height: 100%;
+}
+
+/* Eligibility Checklist Element Item Row Configuration Sub-groups */
+.km-eligibility-bullet-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.km-eligibility-checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.km-checklist-verified-tick {
+    color: #10b981;
+    font-weight: 900;
+    font-size: 1.1rem;
+    line-height: 1.3;
+}
+
+.km-checklist-text-content {
+    font-size: 1.02rem;
+    line-height: 1.5;
+    color: #475569;
+    font-weight: 500;
+}
+
+/* Estimated Cost Plate Element Panel Internal Components Blocks */
+.km-tuition-inner-highlight-plate {
+    background-color: #f8fafc;
+    border-radius: 12px;
+    padding: 24px;
+    border: 1px solid var(--km-hex-card-border-line);
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.km-tuition-label-subheading {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--km-hex-text-muted-slate);
+    letter-spacing: 0.08em;
+}
+
+.km-tuition-numeric-display {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+.km-tuition-currency-value {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--km-hex-deep-emerald);
+    letter-spacing: -0.02em;
+}
+
+.km-tuition-period-cadence {
+    font-size: 1.05rem;
+    color: var(--km-hex-text-muted-slate);
+    font-weight: 500;
+}
+
+.km-tuition-disclaimer-footnote-text {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--km-hex-text-muted-slate);
+    font-style: italic;
+    margin: 0;
+}
+
+/* --- Career Placement Sub-Grid Systems Layer Matrix --- */
+.km-career-opportunities-matrix-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.km-career-sub-quadrant-card {
+    background-color: #f1f5f9;
+    border-radius: 12px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.km-career-sub-quadrant-card:hover {
+    transform: translateY(-2px);
+    background-color: #e2e8f0;
+}
+
+.km-career-quadrant-icon-frame {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+.km-career-quadrant-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--km-hex-dark-slate);
+    margin: 0 0 8px 0;
+}
+
+.km-career-quadrant-description {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #475569;
+    margin: 0;
+}
+
+/* --- High Impact Banner Engagement Card Board Plate Panel --- */
+.km-sticky-action-engagement-banner-plate {
+    background: linear-gradient(90deg, #f8fafc 0%, #edf2f7 100%);
+    border-radius: 18px;
+    padding: 36px 44px;
+    border: 1px solid var(--km-hex-card-border-line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    box-shadow: 0 4px 20px rgba(11, 34, 38, 0.01);
+}
+
+.km-engagement-text-grouping {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.km-sticky-action-engagement-banner-plate h3 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--km-hex-dark-slate);
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+.km-sticky-action-engagement-banner-plate p {
+    font-size: 1.02rem;
+    line-height: 1.5;
+    color: #475569;
+    margin: 0;
+    max-width: 620px;
+}
+
+.km-banner-action-consultation-trigger-btn {
+    background-color: var(--km-hex-deep-emerald);
+    color: var(--km-hex-pure-white);
+    padding: 16px 36px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 14px rgba(28, 78, 86, 0.2);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.km-banner-action-consultation-trigger-btn:hover {
+    background-color: var(--km-hex-dark-slate);
+    transform: translateY(-1px);
+}
+
+.km-cta-arrow-vector-symbol {
+    font-size: 1.1rem;
+}
+
+/* --- Base Universal Copyright Layout Strip Footer Section Row --- */
+.km-global-system-legal-basefooter {
+    background-color: #eaf0f4;
+    padding: 24px 6%;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--km-hex-text-muted-slate);
+    border-top: 1px solid var(--km-hex-card-border-line);
+    margin-top: auto;
+}
+
+/* --- Responsive Layout Media Breakpoint Adaptation Layers --- */
+@media (max-width: 1024px) {
+    .km-career-opportunities-matrix-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .km-hero-header-panel {
+        padding: 60px 24px 100px 24px;
+    }
+
+    .km-hero-main-title {
+        font-size: 2.2rem;
+    }
+
+    .km-main-content-body {
+        width: 92%;
+        margin-top: -40px;
+        gap: 24px;
+    }
+
+    .km-detailed-feature-card {
+        padding: 28px;
+    }
+
+    .km-split-data-cards-row {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .km-career-opportunities-matrix-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .km-sticky-action-engagement-banner-plate {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 28px;
+        gap: 24px;
+    }
+
+    .km-banner-action-consultation-trigger-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

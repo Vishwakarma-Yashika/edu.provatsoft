@@ -1,0 +1,37 @@
+.kpi-section {
+    width: 100%;
+    padding: 60px 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    background: #ffffff;
+}
+
+.kpi-item {
+    text-align: center;
+
+    opacity: 0;
+    transform: translateY(50px);
+
+    transition: all 0.8s ease;
+}
+
+.kpi-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.kpi-number {
+    font-size: 52px;
+    font-weight: 800;
+    color: #111;
+    display: block;
+}
+
+.kpi-item p {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #211e1e;
+}

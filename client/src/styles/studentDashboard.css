@@ -1,0 +1,375 @@
+/* ===================================
+   DASHBOARD ROOT
+=================================== */
+
+.dashboard-container {
+    padding: 32px;
+    background: #f7fafb;
+    min-height: 100vh;
+}
+
+/* ===================================
+   STATS SECTION
+=================================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border: 1px solid rgba(17, 45, 50, 0.06);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+    font-size: 42px;
+    color: #254E58;
+    background: rgba(136, 189, 188, 0.15);
+    padding: 12px;
+    border-radius: 14px;
+}
+
+.stat-card h4 {
+    margin: 0;
+    color: #4F4A41;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.stat-card h2 {
+    margin-top: 6px;
+    color: #112D32;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* ===================================
+   PROGRESS SECTION
+=================================== */
+
+.progress-section {
+    background: white;
+    border-radius: 22px;
+    padding: 30px;
+    margin-bottom: 35px;
+    border: 1px solid rgba(17, 45, 50, 0.06);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.section-header {
+    margin-bottom: 30px;
+}
+
+.section-header h2 {
+    color: #112D32;
+    margin: 0;
+    font-size: 24px;
+}
+
+.progress-steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 110px;
+}
+
+.step span {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #eef5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.step p {
+    margin: 0;
+    font-size: 14px;
+    text-align: center;
+    color: #4F4A41;
+}
+
+.step.completed span {
+    background: #254E58;
+    color: white;
+}
+
+.step.active span {
+    background: #88BDBC;
+    color: white;
+    animation: pulse 1.5s infinite;
+}
+
+.line {
+    flex: 1;
+    height: 4px;
+    background: #d9e4e5;
+    margin: 0 10px;
+    border-radius: 50px;
+}
+
+.line.completed {
+    background: #254E58;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(136, 189, 188, 0.6);
+    }
+
+    70% {
+        box-shadow: 0 0 0 14px rgba(136, 189, 188, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(136, 189, 188, 0);
+    }
+}
+
+/* ===================================
+   MAIN GRID
+=================================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+.dashboard-left,
+.dashboard-right {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* ===================================
+   PANELS
+=================================== */
+
+.panel {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid rgba(17, 45, 50, 0.06);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.panel h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #112D32;
+}
+
+/* ===================================
+   ACTIVITY
+=================================== */
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.activity-item {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #edf2f2;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: rgba(136, 189, 188, 0.15);
+    color: #254E58;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.activity-item h4 {
+    margin: 0;
+    color: #112D32;
+}
+
+.activity-item p {
+    margin: 4px 0 0;
+    color: #4F4A41;
+    font-size: 14px;
+}
+
+/* ===================================
+   ACTION CARDS
+=================================== */
+
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.action-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    cursor: pointer;
+    border: 1px solid rgba(17, 45, 50, 0.06);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.action-card:hover {
+    transform: translateY(-8px);
+    border-color: #88BDBC;
+}
+
+.action-icon {
+    font-size: 42px;
+    color: #254E58;
+    margin-bottom: 15px;
+}
+
+.action-card h3 {
+    margin: 0 0 10px;
+    color: #112D32;
+}
+
+.action-card p {
+    margin: 0;
+    color: #4F4A41;
+    line-height: 1.6;
+}
+
+/* ===================================
+   PROFILE BAR
+=================================== */
+
+.progress-bar {
+    height: 12px;
+    border-radius: 30px;
+    background: #edf2f2;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg,
+            #88BDBC,
+            #254E58);
+}
+
+/* ===================================
+   BUTTONS
+=================================== */
+
+.primary-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #254E58;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #112D32;
+}
+
+/* ===================================
+   SCHOLARSHIP
+=================================== */
+
+.scholarship-panel {
+    text-align: center;
+}
+
+.coming-soon {
+    display: inline-block;
+    background: #fff3cd;
+    color: #856404;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 1200px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-steps {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .line {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

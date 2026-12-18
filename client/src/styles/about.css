@@ -1,0 +1,607 @@
+/* ==========================================================================
+   DESIGN SYSTEM VARIABLE SETUP
+   ========================================================================== */
+:root {
+    --primary-dark: #112D32;
+    --teal-headings: #254E58;
+    --accent: #88BDBC;
+    --background: #f6f9fb;
+    --white: #ffffff;
+    --text-muted: #4a5568;
+    --card-shadow: 0 4px 20px rgba(17, 45, 50, 0.05);
+    --card-hover-shadow: 0 10px 30px rgba(17, 45, 50, 0.12);
+    --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Page Layout Reset Context */
+.about-page-wrapper {
+    background-color: var(--background);
+    color: var(--primary-dark);
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    line-height: 1.6;
+}
+
+/* Global Heading Defaults inside context */
+.vm-section h2,
+.gallery-section h2,
+.ceo-section h2,
+.social h2 {
+    color: var(--teal-headings);
+    font-weight: 700;
+    text-align: center;
+    margin-top: 0;
+}
+
+/* ==========================================================================
+   1. HERO SECTION
+   ========================================================================== */
+/* ==========================================================================
+   1. HERO SECTION (STRICTLY ISOLATED TO ABOUT PAGE HERO)
+   ========================================================================== */
+.about-hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* This targets .hero-overlay ONLY inside the about section */
+.about-hero-section .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg,
+            rgba(113, 185, 198, 0.9) 0%,
+            rgba(58, 140, 156, 0.85) 50%,
+            rgba(11, 29, 32, 0.92) 100%);
+    z-index: 1;
+}
+
+/* This targets .hero-content ONLY inside the about section */
+.about-hero-section .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-hero-section .hero-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffffff !important;
+    margin: 0;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6), 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.about-hero-section .hero-content p {
+    font-size: 1.2rem;
+    color: #ffffff !important;
+    max-width: 680px;
+    margin: 0;
+    line-height: 1.65;
+    opacity: 1;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6), 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* ==========================================================================
+   2. ABOUT PARAGRAPH SECTION
+   ========================================================================== */
+.about-text-section {
+    padding: 100px 20px 60px 20px;
+    background-color: var(--white);
+    position: relative;
+}
+
+.about-text-section::before {
+    content: "";
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background-color: var(--accent);
+    border-radius: 2px;
+}
+
+.about-text-section .container {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-text-section p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.85;
+    margin: 0 0 28px 0;
+}
+
+.about-text-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   3. VISION + MISSION SECTION (MODERN CIRCULAR AESTHETIC)
+   ========================================================================== */
+.vm-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px 80px 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    justify-items: center;
+}
+
+.vm-card {
+    background-color: #f8fafc;
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    padding: 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: none;
+    box-shadow: none;
+    position: relative;
+    overflow: visible;
+    transition: background-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.vm-card::before {
+    content: "";
+    position: absolute;
+    top: -12px;
+    left: -12px;
+    right: -12px;
+    bottom: -12px;
+    border-radius: 50%;
+    border: 4px solid transparent;
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+}
+
+.vm-card.mission::before {
+    border-top-color: var(--accent);
+    border-right-color: var(--accent);
+    transform: rotate(-45deg);
+}
+
+.vm-card.vision::before {
+    border-bottom-color: var(--teal-headings);
+    border-left-color: var(--teal-headings);
+    transform: rotate(135deg);
+}
+
+.vm-card:hover {
+    background-color: var(--white);
+    box-shadow: 0 12px 35px rgba(17, 45, 50, 0.06);
+}
+
+.vm-card.mission:hover::before {
+    transform: rotate(135deg);
+}
+
+.vm-card.vision:hover::before {
+    transform: rotate(315deg);
+}
+
+.vm-card::after {
+    display: none !important;
+}
+
+.vm-card h2 {
+    font-size: 1.6rem;
+    color: var(--teal-headings);
+    font-weight: 700;
+    margin: 0 0 12px 0;
+    letter-spacing: -0.3px;
+}
+
+.vm-card h2::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: rgba(37, 78, 88, 0.15);
+    margin: 12px auto 0 auto;
+}
+
+.vm-card p {
+    font-size: 0.98rem;
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.6;
+    max-width: 260px;
+}
+
+/* ==========================================================================
+   4. PREMIUM IMAGE GALLERY SECTION (FIXED ASPECT RATIOS & SPACING)
+   ========================================================================== */
+.gallery-section {
+    padding: 100px 20px;
+    background-color: var(--white);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.gallery-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+    letter-spacing: -0.5px;
+    position: relative;
+}
+
+/* Preserves natural image aspect ratios and aligns spacing dynamically */
+.gallery-grid {
+    column-count: 3;
+    column-gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Individual Card Wrapper */
+.gallery-item {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 24px;
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    background-color: #f8fafc;
+
+    /* Viewport entry scroll animation hook */
+    opacity: 0;
+    transform: translateY(40px);
+    animation: galleryFadeIn linear both;
+    animation-timeline: view();
+    animation-range: entry 15% cover 35%;
+}
+
+/* Images render cleanly with no structural distortion or severe cropping */
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    transition: transform var(--transition-smooth);
+}
+
+/* Dynamic Accent Overlay */
+.gallery-item::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(37, 78, 88, 0) 60%, rgba(17, 45, 50, 0.4) 100%);
+    opacity: 0;
+    transition: opacity var(--transition-smooth);
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Interaction States */
+.gallery-item:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-hover-shadow);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+.gallery-item:hover::after {
+    opacity: 1;
+}
+
+/* Unlocks absolute layout boundaries to support flexible column flow */
+.gallery-item.featured {
+    border: none;
+}
+
+.gallery-item:nth-child(1),
+.gallery-item:nth-child(4),
+.gallery-item:nth-child(7),
+.gallery-item:nth-child(9) {
+    grid-column: auto;
+    grid-row: auto;
+}
+
+/* ==========================================================================
+   5. CEO SECTION
+   ========================================================================== */
+.ceo-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.ceo-card {
+    background-color: var(--white);
+    border-radius: 24px;
+    padding: 55px;
+    box-shadow: var(--card-shadow);
+    border: 1px solid rgba(37, 78, 88, 0.07);
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    position: relative;
+}
+
+.ceo-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 4px solid #ffffff;
+    box-shadow: 0 8px 24px rgba(17, 45, 50, 0.1);
+}
+
+.ceo-card>div {
+    flex-grow: 1;
+}
+
+.ceo-card h2 {
+    font-size: 2rem;
+    color: var(--teal-headings);
+    text-align: left;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.5px;
+}
+
+.ceo-card h4 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+    margin: 0 0 24px 0;
+}
+
+.ceo-card p {
+    font-size: 1.02rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+    margin: 0 0 28px 0;
+}
+
+.ceo-card .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.ceo-card .tags span {
+    background-color: #f1f6f7;
+    color: var(--teal-headings);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 30px;
+    border: 1px solid rgba(37, 78, 88, 0.08);
+}
+
+/* ==========================================================================
+   6. CONNECT WITH US SECTION (COMPACT TEAL SHADES)
+   ========================================================================== */
+.social {
+    background-color: #f0f5f6;
+    /* Soft, custom muted-teal frame hue */
+    max-width: 100%;
+    padding: 45px 20px;
+    /* Reduced vertical padding */
+    box-sizing: border-box;
+}
+
+.social h2 {
+    margin-bottom: 35px;
+    /* Tighter heading margin */
+    font-size: 1.8rem;
+    /* Slightly smaller heading size */
+    letter-spacing: -0.5px;
+}
+
+.social .links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    /* Tighter column gap */
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Layout Anchor Blocks */
+.social .links a {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    position: relative;
+    padding: 5px;
+    transition: transform var(--transition-smooth);
+}
+
+/* Compact Circular Icon Badge Design */
+.social .links .icon-circle {
+    width: 60px;
+    /* Reduced from 90px */
+    height: 60px;
+    /* Reduced from 90px */
+    background-color: var(--teal-headings);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    /* Reduced from 24px */
+    box-shadow: 0 3px 10px rgba(37, 78, 88, 0.12);
+    transition: transform var(--transition-smooth), background-color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+/* Downsized FontAwesome Icons configuration */
+.social .links .icon-circle i {
+    color: var(--white);
+    font-size: 1.5rem;
+    /* Reduced icon size to fit the smaller circle perfectly */
+}
+
+/* Card Heading Text */
+.social .links a h3 {
+    font-size: 1.1rem;
+    /* Slightly smaller card titles */
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--teal-headings);
+    margin: 0 0 6px 0;
+    letter-spacing: 0.5px;
+}
+
+/* Card Paragraph Subtext */
+.social .links a p {
+    font-size: 0.88rem;
+    /* Slightly smaller text size */
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.4;
+    max-width: 220px;
+}
+
+/* Interactive Hover Elevation Adjustments */
+.social .links a:hover {
+    transform: translateY(-3px);
+}
+
+/* Fluid color transitions inside the rings on hover */
+.social .links a:hover .icon-circle {
+    background-color: var(--accent);
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(136, 189, 188, 0.25);
+}
+
+/* ==========================================================================
+   ✨ EXTRA GLIDE REVEAL KEYFRAMES
+   ========================================================================== */
+@keyframes galleryFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(60px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ==========================================================================
+   UPDATED RESPONSIVE MEDIA ADAPTATIONS
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .gallery-grid {
+        column-count: 3;
+        column-gap: 20px;
+    }
+
+    .gallery-item {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .vm-section {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        padding-bottom: 60px;
+    }
+
+    .ceo-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 30px;
+        gap: 24px;
+    }
+
+    .ceo-card h2,
+    .ceo-card h4 {
+        text-align: center;
+    }
+
+    .ceo-card .tags {
+        justify-content: center;
+    }
+
+    .social .links {
+        gap: 30px;
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        column-count: 2;
+    }
+
+    /* Stack the new social blocks beautifully on tablets */
+    .social .links {
+        flex-direction: column;
+        align-items: center;
+        gap: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .about-text-section {
+        padding: 80px 20px 40px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        column-count: 1;
+    }
+
+    .vm-card {
+        width: 290px;
+        height: 290px;
+        padding: 25px;
+    }
+
+    .vm-card p {
+        font-size: 0.9rem;
+        max-width: 200px;
+    }
+}

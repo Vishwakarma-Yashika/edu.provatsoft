@@ -1,0 +1,54 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Global color variables */
+:root {
+
+    /* Main colors */
+    --primary-color: #2563eb;
+    --secondary-color: #7c3aed;
+
+    /* Neutral colors */
+    --background-color: #ffffff;
+    --text-color: #111827;
+
+    /* Extra UI colors */
+    --light-gray: #f3f4f6;
+    --border-color: #d1d5db;
+
+    /* Common spacing */
+    --padding: 20px;
+
+    /* Border radius */
+    --radius: 10px;
+}
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* Common button styling */
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 14px;
+}
+
+/* Common container class */
+.container {
+    padding: 40px;
+}

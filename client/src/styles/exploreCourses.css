@@ -1,0 +1,400 @@
+/* --- System Typography & Layout Standard Variables Scope --- */
+.ec-global-scope {
+    --ec-hex-dark-slate: #0b2226;
+    --ec-hex-deep-emerald: #1c4e56;
+    --ec-hex-mint-accent: #437f87;
+    --ec-hex-soft-teal: #a3c6c4;
+    --ec-hex-base-bg: #f4f7f6;
+    --ec-hex-pure-white: #ffffff;
+    --ec-hex-muted-text-color: #627578;
+    --ec-hex-card-border-line: #e3ebf0;
+
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--ec-hex-base-bg);
+    color: var(--ec-hex-dark-slate);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ec-global-scope * {
+    box-sizing: border-box;
+}
+
+/* --- Immersive Emerald Hero Header Block Panel --- */
+.ec-hero-showcase-panel {
+    background: linear-gradient(180deg, #10343a 0%, var(--ec-hex-dark-slate) 100%);
+    color: var(--ec-hex-pure-white);
+    padding: 60px 6% 140px 6%;
+}
+
+.ec-hero-content-frame {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.ec-hero-content-frame h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin: 0 0 16px 0;
+}
+
+.ec-hero-content-frame p {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    max-width: 620px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 300;
+}
+
+/* --- Floating Absolute Filtering Panel Control Center Card --- */
+.ec-filter-deck-wrapper {
+    max-width: 1200px;
+    width: 90%;
+    margin: -80px auto 0 auto;
+    padding: 0;
+    position: relative;
+    z-index: 10;
+}
+
+.ec-filter-deck-card {
+    background-color: var(--ec-hex-pure-white);
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 20px 40px rgba(11, 34, 38, 0.05);
+    border: 1px solid var(--ec-hex-card-border-line);
+}
+
+/* Search Row Control Layout Element Block Box */
+.ec-search-field-control-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.ec-lens-vector-graphic {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+}
+
+.ec-main-search-input {
+    width: 100%;
+    padding: 16px 20px 16px 54px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    color: var(--ec-hex-dark-slate);
+    background-color: var(--ec-hex-pure-white);
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.ec-main-search-input:focus {
+    outline: none;
+    border-color: var(--ec-hex-mint-accent);
+    box-shadow: 0 0 0 4px rgba(67, 127, 135, 0.1);
+}
+
+/* Multi Select Dropdown Drop Rows Box Elements Layout Grid */
+.ec-select-dropdown-matrix-line {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.ec-native-select-control {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    background-color: var(--ec-hex-pure-white);
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ec-native-select-control:focus {
+    outline: none;
+    border-color: var(--ec-hex-mint-accent);
+}
+
+/* Action Button Footers Line Area Elements Group */
+.ec-filter-actions-footer-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.ec-clear-all-action-trigger {
+    background: transparent;
+    border: none;
+    font-size: 0.95rem;
+    color: var(--ec-hex-mint-accent);
+    font-weight: 600;
+    cursor: pointer;
+    position: absolute;
+    left: 0;
+    padding: 6px 0;
+    transition: opacity 0.2s ease;
+}
+
+.ec-clear-all-action-trigger:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+.ec-primary-search-submit-btn {
+    background-color: var(--ec-hex-deep-emerald);
+    color: var(--ec-hex-pure-white);
+    padding: 14px 56px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(28, 78, 86, 0.15);
+    transition: background-color 0.2s ease;
+}
+
+.ec-primary-search-submit-btn:hover {
+    background-color: var(--ec-hex-dark-slate);
+}
+
+/* --- Main Results Canvas Layout Structure Area Grid --- */
+.ec-main-content-layout-area {
+    max-width: 1200px;
+    width: 90%;
+    margin: 48px auto 0 auto;
+    flex: 1;
+}
+
+.ec-courses-grid-system-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+/* --- Premium Grid Result Cards Elements Setup Matrix --- */
+.ec-academic-program-premium-card {
+    background-color: var(--ec-hex-pure-white);
+    border-radius: 16px;
+    padding: 32px;
+    border: 1px solid var(--ec-hex-card-border-line);
+    box-shadow: 0 4px 20px rgba(11, 34, 38, 0.01);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.3s ease;
+}
+
+.ec-academic-program-premium-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(11, 34, 38, 0.04);
+}
+
+/* Badges Alignment System Row Lines Control Elements */
+.ec-card-badges-alignment-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.ec-badge-pill {
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 4px;
+    letter-spacing: 0.02em;
+}
+
+.ec-category-pill-type {
+    background-color: #e2f1f3;
+    color: #2a6f79;
+}
+
+.ec-level-pill-type {
+    background-color: #f1f5f9;
+    color: #64748b;
+}
+
+/* Main Core Context Heading Layout Blocks Labels */
+.ec-program-card-main-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--ec-hex-dark-slate);
+    line-height: 1.35;
+    margin: 0 0 24px 0;
+    letter-spacing: -0.01em;
+}
+
+/* Parameter Metrics Structural Row Line Container Item Components */
+.ec-program-duration-metric-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748b;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: auto;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed var(--ec-hex-card-border-line);
+}
+
+.ec-duration-clock-icon-vector {
+    display: flex;
+    align-items: center;
+    color: #94a3b8;
+}
+
+/* Bottom Actions Blocks Footers Layout Columns Aligners Container Elements */
+.ec-program-card-interactive-footer-block {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: 20px;
+}
+
+/* Button UI Components Alignment Configuration Setup System Layers */
+.ec-premium-action-know-more-btn {
+    background: transparent;
+    border: 1px solid var(--ec-hex-deep-emerald);
+    color: var(--ec-hex-deep-emerald);
+    padding: 10px 24px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+    transition: all 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.ec-premium-action-know-more-btn:hover {
+    background-color: var(--ec-hex-deep-emerald);
+    color: var(--ec-hex-pure-white);
+}
+
+.ec-action-btn-arrow-vector {
+    font-size: 1.05rem;
+    line-height: 1;
+}
+
+/* --- Empty Search Handling View Fallbacks Canvas Box Section Layout --- */
+.ec-grid-empty-fallback-state {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: var(--ec-hex-pure-white);
+    border-radius: 16px;
+    border: 1px solid var(--ec-hex-card-border-line);
+}
+
+.ec-grid-empty-fallback-state h3 {
+    font-size: 1.4rem;
+    margin: 0 0 8px 0;
+    color: var(--ec-hex-dark-slate);
+}
+
+.ec-grid-empty-fallback-state p {
+    font-size: 1rem;
+    color: #64748b;
+    margin: 0;
+}
+
+/* --- Classic Center Row Pagination Footer Layout Matrix Track Elements --- */
+.ec-pagination-navigation-row-strip {
+    display: flex;
+    justify-content: center;
+    margin: 48px 0 60px 0;
+}
+
+.ec-pagination-pills-button-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #eaf0f2;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+.ec-pagination-numeric-pill-btn,
+.ec-pagination-arrow-step-btn {
+    background: transparent;
+    border: none;
+    height: 36px;
+    width: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 6px;
+    color: var(--ec-hex-deep-emerald);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.ec-pagination-numeric-pill-btn:hover:not(.ec-active-page-state-pill),
+.ec-pagination-arrow-step-btn:hover:not(:disabled) {
+    background-color: rgba(28, 78, 86, 0.08);
+}
+
+.ec-active-page-state-pill {
+    background-color: var(--ec-hex-deep-emerald) !important;
+    color: var(--ec-hex-pure-white) !important;
+}
+
+.ec-pagination-arrow-step-btn:disabled {
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* --- Responsive Media Viewport Adaptations Controls System Matrix --- */
+@media (max-width: 1024px) {
+    .ec-courses-grid-system-layout {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .ec-select-dropdown-matrix-line {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .ec-courses-grid-system-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .ec-select-dropdown-matrix-line {
+        grid-template-columns: 1fr;
+    }
+
+    .ec-hero-content-frame h1 {
+        font-size: 2.2rem;
+    }
+
+    .ec-filter-deck-card {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,223 @@
+/* Brand Color System Configuration */
+:root {
+    --color-primary: #88BDBC;
+    /* Pewter Blue / Light Teal */
+    --color-secondary: #254E58;
+    /* Brand Dark Teal */
+    --color-dark: #112D32;
+    /* Corporate Deep Dark Teal */
+    --color-background: #F8FAFC;
+    /* Clean Modern Canvas */
+    --color-light-teal-bg: #E8F4F4;
+    /* Premium Soft Light Teal */
+}
+
+.features-section {
+    padding: 90px 8%;
+    background:
+        radial-gradient(circle at top right, rgba(136, 189, 188, 0.16), transparent 42%),
+        radial-gradient(circle at bottom left, rgba(37, 78, 88, 0.12), transparent 38%),
+        var(--color-background);
+    border-top: 1px solid rgba(136, 189, 188, 0.08);
+}
+
+/* --- Section Heading --- */
+.features-heading {
+    text-align: center;
+    margin-bottom: 70px;
+    opacity: 0;
+    transform: translateY(25px);
+    filter: blur(6px);
+    animation: headingReveal 0.9s ease forwards;
+}
+
+@keyframes headingReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+        filter: blur(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+.features-heading h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--color-dark);
+    letter-spacing: -0.5px;
+    background: linear-gradient(90deg, var(--color-dark), var(--color-primary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-decoration: none !important;
+}
+
+.features-heading h2 span {
+    color: var(--color-secondary);
+    -webkit-text-fill-color: var(--color-secondary);
+    text-decoration: none !important;
+}
+
+.features-heading p {
+    margin-top: 12px;
+    font-size: 18px;
+    color: var(--color-dark);
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Fixed Layout Grid: Enforces a clean 3x3 layout on Desktop --- */
+/* --- Adjust the overall row container size --- */
+.features-section .features-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 24px !important;
+    /* Reduced gap from 32px to 24px to pull the cards closer together */
+    max-width: 980px !important;
+    /* Shrinking the max-width makes the cards significantly narrower */
+    margin: 0 auto !important;
+}
+
+/* --- Base Structural Feature Card Styling --- */
+.features-grid .feature-card {
+    position: relative;
+    border-radius: 20px !important;
+    /* Slightly sharper corner curve matches a smaller profile better */
+    padding: 28px 20px !important;
+    /* MINIMIZED PADDING: Dropped top/bottom height and side breathing room */
+    text-align: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    height: auto !important;
+    /* Allows cards to wrap tightly around text instead of stretching down */
+    border: 2px solid transparent !important;
+    box-shadow: 0 8px 24px rgba(37, 104, 116, 0.04) !important;
+    overflow: hidden;
+    box-sizing: border-box !important;
+    transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1),
+        box-shadow 0.35s ease,
+        border-color 0.35s ease !important;
+}
+
+/* Reset any default background overrides from background gradients */
+.features-grid .feature-card::before {
+    display: none !important;
+}
+
+/* --- Dynamic Floating and Teal Border Hover Actions --- */
+.features-grid .feature-card:hover {
+    transform: translateY(-8px) scale(1.01) !important;
+    box-shadow: 0 20px 40px rgba(17, 45, 50, 0.16) !important;
+}
+
+/* --- Large Circular White Icon System --- */
+.features-grid .feature-card .feature-card__icon-wrapper {
+    background-color: #FFFFFF !important;
+    border-radius: 50% !important;
+    width: 90px !important;
+    /* Adjusted slightly down from 96px for compact balance */
+    height: 90px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin-bottom: 28px !important;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06) !important;
+    transition: transform 0.35s ease !important;
+    flex-shrink: 0 !important;
+}
+
+.features-grid .feature-card:hover .feature-card__icon-wrapper {
+    transform: scale(1.06) !important;
+}
+
+/* --- Card Typography System --- */
+.features-grid .feature-card h3 {
+    font-size: 18px !important;
+    /* Balanced font size for smaller card profile */
+    font-weight: 700 !important;
+    margin-bottom: 14px !important;
+    line-height: 1.4 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+}
+
+.features-grid .feature-card p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    margin-top: auto !important;
+}
+
+/* ==========================================================================
+   SPECIFIC VARIANT ENFORCEMENT SECTION
+   ========================================================================== */
+
+/* --- Variant 1: Dark Alternating Cards (#254E58) --- */
+.features-grid .feature-card.feature-card--dark {
+    background: var(--color-secondary) !important;
+}
+
+.features-grid .feature-card.feature-card--dark:hover {
+    border-color: var(--color-primary) !important;
+}
+
+.features-grid .feature-card.feature-card--dark h3 {
+    color: #FFFFFF !important;
+}
+
+.features-grid .feature-card.feature-card--dark p {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.features-grid .feature-card.feature-card--dark .feature-card__icon-wrapper svg {
+    color: var(--color-secondary) !important;
+}
+
+/* --- Variant 2: Light Alternating Cards (#E8F4F4) --- */
+.features-grid .feature-card.feature-card--light {
+    background: var(--color-light-teal-bg) !important;
+}
+
+.features-grid .feature-card.feature-card--light:hover {
+    border-color: var(--color-secondary) !important;
+}
+
+.features-grid .feature-card.feature-card--light h3 {
+    color: var(--color-dark) !important;
+}
+
+.features-grid .feature-card.feature-card--light p {
+    color: var(--color-dark) !important;
+}
+
+.features-grid .feature-card.feature-card--light .feature-card__icon-wrapper svg {
+    color: var(--color-secondary) !important;
+}
+
+/* --- Precise Responsive Layout Refinements --- */
+@media (max-width: 1024px) {
+    .features-section .features-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        /* Fluidly handles tablets with 2 columns */
+        gap: 24px !important;
+        padding: 0 24px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .features-section .features-grid {
+        grid-template-columns: 1fr !important;
+        /* Stack cleanly on mobile views */
+        gap: 20px !important;
+        padding: 0 16px !important;
+    }
+
+    .features-grid .feature-card {
+        padding: 36px 24px !important;
+    }
+}
